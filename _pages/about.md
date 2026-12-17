@@ -204,7 +204,7 @@ Prior to my Ph.D., I received my M.Sc. degree (with Honours) in Computer Science
           <div style="margin-bottom: 0.25rem; font-size:0.75rem; color: var(--global-text-color-light, #6c757d);"><strong>Key Works:</strong></div>
           <a href="#jiao2025hagi">HAGI (UIST'25)</a>
           <a href="#jiao2025hagi++">HAGI++ (TVCG'26)</a>
-          <span class="tag">[Under Submission]</span>
+          <a href="#jiao2026bodygaze">3BG (arXiv'26)</a>
         </div>
       </div>
     </div>
