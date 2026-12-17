@@ -173,7 +173,7 @@ Prior to my Ph.D., I received my M.Sc. degree (with Honours) in Computer Science
 <details open>
 <summary style="cursor: pointer; font-weight: 600; margin-bottom: 0.75rem;">Show / Hide Research Overview</summary>
 
-<p>My research spans <strong>human behaviour modelling</strong>, <strong>egocentric computer vision</strong>, <strong>3D vision and video generation</strong>, and <strong>robot policy learning</strong>. Motivated by recent advances in general vision-language models (such as FABLE 5.2, GEMINI 4, and GPT Astra), I work towards developing stronger foundational robot policies that can naturally generalise to human-robot interaction. Moving from modelling <em>where</em> people look and <em>how</em> they coordinate their movements to generating <em>what</em> people see across perspectives, I aim to leverage 3D spatial representations and human behavioural priors to advance generative world models and policy learning algorithms, as well as transferring human skills into robot policies (VLA/WAM).</p>
+<p>My research spans <strong>human behaviour modelling</strong>, <strong>egocentric computer vision</strong>, <strong>3D vision and video generation</strong>, and <strong>robot policy learning</strong>. Motivated by recent advances in general vision-language models (such as FABLE 5.2, GEMINI 4, and GPT Astra), I work towards developing stronger foundational robot policies that can naturally generalise to human-robot interaction. Moving from modelling <em>where</em> people look and <em>how</em> they coordinate their movements to generating <em>what</em> people see across perspectives, I aim to leverage 3D spatial representations and human behavioural priors to advance generative world models and policy learning algorithms, as well as transferring human skills into robot policies.</p>
 
 <div class="research-overview-card">
   <div class="flow-root-node">
@@ -212,7 +212,7 @@ Prior to my Ph.D., I received my M.Sc. degree (with Honours) in Computer Science
       <div class="flow-pillar-card">
         <div class="flow-pillar-title">3. World Models &amp; Robot Policy Learning</div>
         <div class="flow-pillar-subtitle">What We See &amp; How Policies Generalise</div>
-        <div class="flow-pillar-desc">Moving beyond single-view perception to 3D-grounded egocentric video generation and generative world models, leveraging 3D spatial representations and human behavioural priors to advance foundational policy algorithms and transfer human skills into robot policies (VLA/WAM).</div>
+        <div class="flow-pillar-desc">Moving beyond single-view perception to 3D-grounded egocentric video generation and generative world models, leveraging 3D spatial representations and human behavioural priors to advance foundational policy algorithms and transfer human skills into robot policies.</div>
         <div class="flow-pillar-links">
           <div style="margin-bottom: 0.25rem; font-size:0.75rem; color: var(--global-text-color-light, #6c757d);"><strong>Key Works:</strong></div>
           <a href="#jiao2026ego2ego">Ego2Ego (arXiv'26)</a>
