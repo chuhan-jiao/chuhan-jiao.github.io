@@ -250,7 +250,7 @@ Prior to my Ph.D., I received my M.Sc. degree (with Honours) in Computer Science
 - Workshop Co-organiser, International Workshop on Pervasive Eye Tracking and Mobile Eye-Based Interaction (PETMEI @ ACM ETRA), 2024 & 2025
 
 **Reviewing**:
-- Conferences: IEEE/CVF CVPR, ACM CHI, UIST, IMWUT (Ubicomp), ETRA
+- Conferences: CVPR, CHI, UIST, IMWUT (Ubicomp), ETRA
 - Journals: IEEE TIP, TVCG, TCSVT
 
 ### Beyond Research
